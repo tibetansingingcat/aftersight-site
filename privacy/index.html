@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aftersight — Privacy Policy</title>
+<style>
+  :root {
+    --background: #F4F1E8; --surface: #ECE8DB; --primary: #2E463F;
+    --text: #243530; --secondary: #5F6F66; --accent: #4A7263; --growth: #C09545;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: #171E1B; --surface: #1F2823; --primary: #E9E5D8;
+      --text: #E9E5D8; --secondary: #93A198; --accent: #7FA894; --growth: #D3A855;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    font-family: -apple-system, system-ui, sans-serif;
+    background: var(--background); color: var(--text);
+    line-height: 1.6; padding: 48px 24px 96px;
+    max-width: 680px; margin: 0 auto;
+  }
+  h1 { font-family: ui-serif, Georgia, serif; font-weight: 600; font-size: 2rem; margin-bottom: 4px; }
+  .effective { font-family: ui-monospace, monospace; font-size: 0.8rem; letter-spacing: 0.06em;
+               text-transform: uppercase; color: var(--secondary); margin-bottom: 40px; }
+  h2 { font-size: 1.15rem; margin: 36px 0 10px; }
+  p, li { color: var(--text); margin-bottom: 12px; }
+  ul { padding-left: 1.3em; }
+  .lede { font-family: ui-serif, Georgia, serif; font-size: 1.15rem; line-height: 1.55;
+          padding: 20px; background: var(--surface); border-radius: 16px; margin-bottom: 32px; }
+  a { color: var(--accent); }
+  .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 32px; }
+  .brand .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--growth); }
+  .brand span { font-family: ui-monospace, monospace; font-size: 0.8rem; letter-spacing: 0.08em;
+                text-transform: uppercase; color: var(--secondary); }
+</style>
+</head>
+<body>
+  <div class="brand"><div class="dot"></div><span>Aftersight</span></div>
+  <h1>Privacy Policy</h1>
+  <p class="effective">Effective 1 August 2026</p>
+
+  <p class="lede">Your journal never leaves your devices. There is no Aftersight server. There are no accounts. We cannot read your entries, and neither can anyone who breaches us, because there is nothing to breach.</p>
+
+  <h2>Your journal</h2>
+  <p>Everything you write in Aftersight — entries, lessons, growth reflections — is stored on your iPhone and, if you use iCloud, synced through your personal iCloud account using Apple's CloudKit. That data is encrypted by Apple in transit and at rest, lives in <em>your</em> private iCloud database, and is technically inaccessible to us. We have no server that touches it, no copy of it, and no way to see it.</p>
+  <p>If you turn off iCloud or sign out, Aftersight keeps working entirely on your device.</p>
+
+  <h2>What we do collect</h2>
+  <p>Two narrow, industry-standard streams — neither contains anything you wrote:</p>
+  <p><strong>Anonymized usage analytics (TelemetryDeck).</strong> We count events like "an entry was created" or "a 30-day reflection was answered" so we know whether the app's core mechanism works. TelemetryDeck is a privacy-first service: identifiers are anonymized, no advertising IDs, no cross-app tracking, no personal profiles. We never send the text of anything you write — the analytics events are names and counts only.</p>
+  <p><strong>Crash reports (Sentry).</strong> If the app crashes, a technical report (stack trace, iOS version, device model) helps us fix it. We have configured Sentry to send no personal information: no IP-based identification, no screenshots, no view contents. Your journal text cannot appear in crash reports.</p>
+
+  <h2>What we never do</h2>
+  <ul>
+    <li>No accounts, no sign-in, no email collection</li>
+    <li>No advertising, no trackers, no third-party data sales — there is no data to sell</li>
+    <li>No reading, processing, or "AI-analyzing" your entries — by design we can't</li>
+    <li>No notifications except the ones your own entries schedule</li>
+  </ul>
+
+  <h2>Notifications</h2>
+  <p>All reminders are scheduled locally on your device. There is no push server. If you enable "Hide entry text in notifications" in Settings, prompt notifications show no journal content on your lock screen.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Delete an entry in the app and it is gone from your device and your iCloud sync. Delete the app and your local data goes with it (iCloud copies are removed per Apple's CloudKit behavior, or via Settings → Apple ID → iCloud → Manage Storage).</p>
+
+  <h2>Children</h2>
+  <p>Aftersight is not directed at children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted at this address with a new effective date. Since the architecture cannot see your data, changes can only be in the direction of describing things more clearly.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:support@tibetansingingcat.com">support@tibetansingingcat.com</a></p>
+</body>
+</html>
